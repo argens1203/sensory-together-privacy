@@ -11,7 +11,7 @@ sell it or share it.**
 
 ## Who we are
 
-Sensory Together is published by [PUBLISHER NAME, as shown on the App Store]. You can
+Sensory Together is published by Argens Ng. You can
 contact us at [CONTACT EMAIL].
 
 ## What the app keeps on your iPhone
