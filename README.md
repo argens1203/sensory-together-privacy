@@ -1,4 +1,4 @@
-# Sensory Together privacy policy
+# Sensory Together website
 
 The privacy policy, support page and home page for the Sensory Together iPhone app, published with GitHub Pages at
 https://sensoryprofile.app and linked from the App Store listing.
