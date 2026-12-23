@@ -12,7 +12,7 @@ sell it or share it.**
 ## Who we are
 
 Sensory Together is published by Argens Ng. You can
-contact us at [CONTACT EMAIL].
+contact us at support@sensoryprofile.app.
 
 ## What the app keeps on your iPhone
 
@@ -88,4 +88,4 @@ information off your iPhone, this policy will say so first, and the app will tel
 
 ## Contact
 
-Questions or requests: [CONTACT EMAIL].
+Questions or requests: support@sensoryprofile.app.
