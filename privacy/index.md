@@ -1,6 +1,6 @@
 # Sensory Together privacy policy
 
-*Effective [DATE OF FIRST APP STORE RELEASE]. Draft for review: not yet published.*
+*Effective 1 January 2027.*
 
 Sensory Together is an iPhone app for parents and caregivers. It helps you explore your
 child's sensory patterns and build activities into a daily routine. This policy explains
