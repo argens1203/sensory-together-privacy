@@ -1,6 +1,6 @@
 # Sensory Together privacy policy
 
-The privacy policy for the Sensory Together iPhone app, published with GitHub Pages at
-https://argens1203.github.io/sensory-together-privacy/ and linked from the App Store listing.
+The privacy policy, support page and home page for the Sensory Together iPhone app, published with GitHub Pages at
+https://sensoryprofile.app and linked from the App Store listing.
 
-`index.md` is the policy and `support/index.md` the support page (https://argens1203.github.io/sensory-together-privacy/support/). Edit them here; GitHub Pages republishes on every push to `main`.
+Published at https://sensoryprofile.app with GitHub Pages: `index.md` is the home page, `privacy/index.md` the privacy policy (https://sensoryprofile.app/privacy/) and `support/index.md` the support page (https://sensoryprofile.app/support/). `CNAME` holds the custom domain. Edit them here; GitHub Pages republishes on every push to `main`.

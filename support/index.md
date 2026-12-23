@@ -10,7 +10,7 @@ routine.
 
 **Where is my information kept?**
 Only on your iPhone. The app has no account and sends nothing over the internet. See the
-[privacy policy](../).
+[privacy policy](../privacy/).
 
 **How do I delete a child, or everything?**
 Tap the child's name at the top of the screen, then **Delete** and confirm. Deleting the
